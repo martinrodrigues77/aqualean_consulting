@@ -890,6 +890,37 @@ body {
     .social-links {
         justify-content: center;
     }
+
+    /* Carrusel valores */
+    .valores-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        gap: 1rem;
+        padding: 0 1rem 2rem;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .valores-grid::-webkit-scrollbar {
+        height: 8px;
+    }
+
+    .valores-grid::-webkit-scrollbar-track {
+        background: rgba(28, 171, 203, 0.1);
+        border-radius: 10px;
+    }
+
+    .valores-grid::-webkit-scrollbar-thumb {
+        background: var(--color-accent);
+        border-radius: 10px;
+    }
+
+    .valor-item {
+        min-width: 85%;
+        scroll-snap-align: center;
+        flex-shrink: 0;
+    }
 }
 
 @media (max-width: 480px) {
